@@ -1,4 +1,4 @@
-# scnn-occ
+# EquivFisheye
 
 ## Step-by-step installation guidance
 
@@ -50,4 +50,5 @@ pip install lie-learn
 cd sph-occ/s2cnn
 pip install .
 ```
+
 
