@@ -1,0 +1,33 @@
+version:
+  'v0.1'
+
+dataset_name:
+  'kitti'
+
+train_proportion:
+  0.8
+
+
+occ_paths:
+  ['data/kitti/kitti-occ/2013_05_28_drive_0000_sync',
+  'data/kitti/kitti-occ/2013_05_28_drive_0002_sync',
+  'data/kitti/kitti-occ/2013_05_28_drive_0003_sync',
+  'data/kitti/kitti-occ/2013_05_28_drive_0004_sync',
+  'data/kitti/kitti-occ/2013_05_28_drive_0005_sync',
+  'data/kitti/kitti-occ/2013_05_28_drive_0006_sync',
+  'data/kitti/kitti-occ/2013_05_28_drive_0007_sync',
+  'data/kitti/kitti-occ/2013_05_28_drive_0009_sync',
+  'data/kitti/kitti-occ/2013_05_28_drive_0010_sync']
+img_paths:
+  ['data/kitti/kitti-illum/2013_05_28_drive_0000_sync',
+  'data/kitti/kitti-illum/2013_05_28_drive_0002_sync',
+  'data/kitti/kitti-illum/2013_05_28_drive_0003_sync',
+  'data/kitti/kitti-illum/2013_05_28_drive_0004_sync',
+  'data/kitti/kitti-illum/2013_05_28_drive_0005_sync',
+  'data/kitti/kitti-illum/2013_05_28_drive_0006_sync',
+  'data/kitti/kitti-illum/2013_05_28_drive_0007_sync',
+  'data/kitti/kitti-illum/2013_05_28_drive_0009_sync',
+  'data/kitti/kitti-illum/2013_05_28_drive_0010_sync']
+
+output_dir:
+  'data'

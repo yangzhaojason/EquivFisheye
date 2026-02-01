@@ -1,0 +1,33 @@
+version:
+  'v0.1'
+
+dataset_name:
+  'kitti'
+
+train_proportion:
+  0.8
+
+
+bbox_paths:
+  ['data/kitti/kitti-3dbbox/2013_05_28_drive_0000_sync.pkl',
+  'data/kitti/kitti-3dbbox/2013_05_28_drive_0002_sync.pkl',
+  'data/kitti/kitti-3dbbox/2013_05_28_drive_0003_sync.pkl',
+  'data/kitti/kitti-3dbbox/2013_05_28_drive_0004_sync.pkl',
+  'data/kitti/kitti-3dbbox/2013_05_28_drive_0005_sync.pkl',
+  'data/kitti/kitti-3dbbox/2013_05_28_drive_0006_sync.pkl',
+  'data/kitti/kitti-3dbbox/2013_05_28_drive_0007_sync.pkl',
+  'data/kitti/kitti-3dbbox/2013_05_28_drive_0009_sync.pkl',
+  'data/kitti/kitti-3dbbox/2013_05_28_drive_0010_sync.pkl']
+img_paths:
+  ['data/kitti/kitti-rect/2013_05_28_drive_0000_sync',
+  'data/kitti/kitti-rect/2013_05_28_drive_0002_sync',
+  'data/kitti/kitti-rect/2013_05_28_drive_0003_sync',
+  'data/kitti/kitti-rect/2013_05_28_drive_0004_sync',
+  'data/kitti/kitti-rect/2013_05_28_drive_0005_sync',
+  'data/kitti/kitti-rect/2013_05_28_drive_0006_sync',
+  'data/kitti/kitti-rect/2013_05_28_drive_0007_sync',
+  'data/kitti/kitti-rect/2013_05_28_drive_0009_sync',
+  'data/kitti/kitti-rect/2013_05_28_drive_0010_sync']
+
+output_dir:
+  'data'
